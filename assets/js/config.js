@@ -15,7 +15,7 @@ window.FOCO_CONFIG = {
   // PUBLICADO em 07/12/2026 (v2.1.1) por ordem da Direção NEXO, com autorização da FOCO declarada pela Direção
   // (publicação, uso de imagem, vigência de horários/planos, campanha e vaga). Ver docs/REGISTRO-HOMOLOGACAO.md (P-01).
   // "homologacao: true" = modo prévia interna (faixa "não publicar" + selos). Em produção: false.
-  versao: "v2.1.2",
+  versao: "v2.1.3",
   homologacao: false,
 
   empresa: {
