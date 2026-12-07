@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="452 203 187 187" width="187" height="187" role="img" aria-label="Símbolo FOCO CROSSBOX">
+  <!-- Alvo com flecha do logotipo oficial, vetorizado. Fundo transparente. -->
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ee6410" stroke-width="6.5" d="M628.43 270.19A87 87 0 1 1 565.07 211.73"/>
+    <path stroke="#fff" stroke-width="7" d="M600.55 279.88A57.5 57.5 0 1 1 557.16 240.2"/>
+    <path stroke="#fff" stroke-width="6" d="M573.88 290.52A29 29 0 1 1 549.79 267.82"/>
+    <path stroke="#ee6410" stroke-width="7" d="M547.5 294.5L575.9 266.1"/>
+  </g>
+  <path fill="#fff" stroke="#ee6410" stroke-width="5" stroke-linejoin="round" d="M575.9 266.1L570.95 251.25 600.65 215.9 607 235 626.1 241.35 590.75 271.05z"/>
+</svg>

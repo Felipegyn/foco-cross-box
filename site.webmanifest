@@ -1,0 +1,12 @@
+{
+  "name": "FOCO CROSS BOX",
+  "short_name": "FOCO",
+  "start_url": "./#estrutura",
+  "display": "browser",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "icons": [
+    { "src": "assets/img/icones/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icones/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 202 604 190" width="604" height="190" role="img" aria-label="FOCO CROSSBOX">
+  <!-- Vetorização fiel do logotipo oficial (assets/img/marca/logo-foco-original.jpg), fundo transparente.
+       "CROSSBOX" usa a fonte Jost (similar à original); substituir pelo vetor oficial quando a FOCO enviar. -->
+  <g fill="#fff">
+    <path d="M46 226h57v21H68v23h31v21H68v43H46z"/>
+    <path fill-rule="evenodd" d="M168 279.5a54.5 54.5 0 1 0 109 0a54.5 54.5 0 1 0-109 0zM190 279.5a32.5 32.5 0 1 0 65 0a32.5 32.5 0 1 0-65 0z"/>
+    <path d="M421 229.84A54 54 0 1 0 421 330.16V305A32 32 0 1 1 421 255z"/>
+  </g>
+  <text x="48" y="375" fill="#ee6410" font-family="Jost, 'Century Gothic', Futura, Arial, sans-serif" font-weight="500" font-size="42" textLength="371" lengthAdjust="spacing">CROSSBOX</text>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ee6410" stroke-width="6.5" d="M628.43 270.19A87 87 0 1 1 565.07 211.73"/>
+    <path stroke="#fff" stroke-width="7" d="M600.55 279.88A57.5 57.5 0 1 1 557.16 240.2"/>
+    <path stroke="#fff" stroke-width="6" d="M573.88 290.52A29 29 0 1 1 549.79 267.82"/>
+    <path stroke="#ee6410" stroke-width="7" d="M547.5 294.5L575.9 266.1"/>
+  </g>
+  <path fill="#fff" stroke="#ee6410" stroke-width="5" stroke-linejoin="round" d="M575.9 266.1L570.95 251.25 600.65 215.9 607 235 626.1 241.35 590.75 271.05z"/>
+</svg>
