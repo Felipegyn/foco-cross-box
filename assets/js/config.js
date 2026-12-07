@@ -15,14 +15,14 @@ window.FOCO_CONFIG = {
   // PUBLICADO em 07/12/2026 (v2.1.1) por ordem da Direção NEXO, com autorização da FOCO declarada pela Direção
   // (publicação, uso de imagem, vigência de horários/planos, campanha e vaga). Ver docs/REGISTRO-HOMOLOGACAO.md (P-01).
   // "homologacao: true" = modo prévia interna (faixa "não publicar" + selos). Em produção: false.
-  versao: "v2.1.4",
+  versao: "v2.1.5",
   homologacao: false,
 
   empresa: {
     nome: "FOCO CROSS BOX",
     // Proposta de campanha criada pela NEXO — NÃO é slogan oficial aprovado.
     sloganProposta: "Seu limite é só o começo.",
-    site: "https://felipegyn.github.io/foco-cross-box/", // GitHub Pages (07/12/2026). Domínio próprio: trocar aqui e rodar tools/publicar.mjs
+    site: "https://www.fococrossbox.com.br/", // domínio próprio (Adendo nº 04). Rollback: docs/DOMINIO-E-INFRAESTRUTURA.md §4
   },
 
   endereco: {

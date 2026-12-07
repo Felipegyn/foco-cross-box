@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://felipegyn.github.io/foco-cross-box/sitemap.xml
+Sitemap: https://www.fococrossbox.com.br/sitemap.xml
