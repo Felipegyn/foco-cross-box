@@ -15,7 +15,7 @@ window.FOCO_CONFIG = {
   // PUBLICADO em 07/12/2026 (v2.1.1) por ordem da Direção NEXO, com autorização da FOCO declarada pela Direção
   // (publicação, uso de imagem, vigência de horários/planos, campanha e vaga). Ver docs/REGISTRO-HOMOLOGACAO.md (P-01).
   // "homologacao: true" = modo prévia interna (faixa "não publicar" + selos). Em produção: false.
-  versao: "v2.1.3",
+  versao: "v2.1.4",
   homologacao: false,
 
   empresa: {
@@ -49,12 +49,12 @@ window.FOCO_CONFIG = {
     horarios: "Olá! Gostaria de consultar os horários de treinamento da FOCO CROSS BOX.",
     geral: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de mais informações.",
     // Modelos contextuais (v2.1). As {chaves} são preenchidas pelo site; o envio depende do clique do visitante.
-    treinoHorario: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de informações sobre os treinos de {dia} às {horario}.",
-    plano: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber mais sobre o plano {plano}, com frequência de {frequencia}, no valor anunciado de {valor}. Poderiam me passar mais informações?",
-    convenio: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber como treinar pelo {convenio}.",
-    feriado: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber os horários especiais do feriado.",
-    hyrox: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber mais sobre as aulas de HYROX.",
-    aulasEspecificas: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber mais sobre as aulas específicas.",
+    treinoHorario: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de informações sobre os treinos de {dia} às {horario}.",
+    plano: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber mais sobre o plano {plano}, com frequência de {frequencia}, no valor anunciado de {valor}. Poderiam me passar mais informações?",
+    convenio: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber como treinar pelo {convenio}.",
+    feriado: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber os horários especiais do feriado.",
+    hyrox: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber mais sobre as aulas de HYROX.",
+    aulasEspecificas: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber mais sobre as aulas específicas.",
   },
 
   social: {
@@ -159,7 +159,7 @@ window.FOCO_CONFIG = {
       id: "foco-all-access",
       nome: "FOCO ALL ACCESS",
       titulo: "6 meses. Sem limites.",                // proposta criativa (sujeita à homologação)
-      descricao: "Seis meses de acesso ilimitado ao FOCO: Cross, HYROX e aulas específicas.",
+      descricao: "Seis meses de acesso ilimitado à FOCO: Cross, HYROX e aulas específicas.",
       periodoMeses: 6,
       acesso: "Ilimitado",
       modalidades: ["Cross", "HYROX", "Aulas específicas"],
@@ -175,7 +175,7 @@ window.FOCO_CONFIG = {
       autorizacaoComercial: true,      //  para retirar, use status "PAUSADA"/"ENCERRADA" ou defina "fim")
       cta: "Quero o FOCO ALL ACCESS",
       destino: "promocoes/foco-all-access/",
-      whatsapp: "Olá! Conheci o FOCO CROSS BOX pelo site e gostaria de saber mais sobre a promoção FOCO ALL ACCESS, com seis meses de acesso ilimitado. Poderiam confirmar a disponibilidade e as condições?",
+      whatsapp: "Olá! Conheci a FOCO CROSS BOX pelo site e gostaria de saber mais sobre a promoção FOCO ALL ACCESS, com seis meses de acesso ilimitado. Poderiam confirmar a disponibilidade e as condições?",
       posicoes: ["home", "planos", "banner", "landing"],
       prioridade: 1,
       fonte: {
@@ -202,7 +202,7 @@ window.FOCO_CONFIG = {
       encerramento: null,
       status: "ABERTA",               // publicada por ordem da Direção em 07/12/2026
       cta: "Quero fazer parte do time",
-      whatsapp: "Olá! Conheci o FOCO CROSS BOX pelo site e tenho interesse na oportunidade para coach. Gostaria de saber mais sobre a disponibilidade da vaga e o processo seletivo.",
+      whatsapp: "Olá! Conheci a FOCO CROSS BOX pelo site e tenho interesse na oportunidade para coach. Gostaria de saber mais sobre a disponibilidade da vaga e o processo seletivo.",
       fonte: { transcricao: "Adendo Executivo nº 02 da Direção (06/12/2026)", observacao: "6 meses de experiência: conforme a primeira peça" },
     },
   ],

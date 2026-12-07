@@ -293,7 +293,7 @@
           '<h4 class="vaga__subtitulo">Requisitos</h4><ul class="vaga__requisitos">' + v.requisitos.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" +
           '<a class="botao botao--primario" target="_blank" rel="noopener" data-vaga-cta href="' + esc(linkWhats(v.whatsapp, v.contato)) + '">' + esc(v.cta) + "</a>" +
           ((v.imagens || []).length ? '<p class="vaga__pecas">' + v.imagens.map(function (src, i) { return '<a href="' + esc(src) + '" target="_blank" rel="noopener">Ver peça original ' + (i + 1) + "</a>"; }).join(" · ") + "</p>" : (HOMOLOG ? '<p class="nota"><span class="pendente">peças originais da vaga: aguardando arquivos</span></p>' : "")) +
-          '<p class="nota">Demais informações sobre a vaga: com a equipe do FOCO. O contato é pelo WhatsApp oficial; o site não coleta currículos.</p>' +
+          '<p class="nota">Demais informações sobre a vaga: com a equipe da FOCO. O contato é pelo WhatsApp oficial; o site não coleta currículos.</p>' +
         "</div></article>";
     }).join("") : '<div class="vaga vaga--vazia"><p class="vaga__rotulo">Oportunidades</p><p>No momento, não há vagas divulgadas no site. Novas oportunidades são anunciadas pela equipe no <a href="' + esc((C.social || {}).instagram || "#") + '" target="_blank" rel="noopener">Instagram oficial</a>.</p></div>';
   }

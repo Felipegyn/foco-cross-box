@@ -4,7 +4,7 @@
  * Evolução da v1 (05/11/2026): mesma geometria oficial, mesmas camadas SVG,
  * agora em ~3 s e com avanço automático para o Hero (sem clique obrigatório).
  *
- *   Cena 01 Expectativa      — fundo industrial com foto real do FOCO em baixa opacidade
+ *   Cena 01 Expectativa      — fundo industrial com foto real da FOCO em baixa opacidade
  *   Cena 02 Formação do alvo — anéis desenhados por SVG (externo laranja, internos brancos)
  *   Cena 03 Trajetória       — a flecha oficial entra pela diagonal superior direita
  *   Cena 04 Impacto          — pulso, onda de energia, luz laranja, vibração discreta e poucas partículas
