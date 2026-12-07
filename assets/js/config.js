@@ -15,7 +15,7 @@ window.FOCO_CONFIG = {
   // PUBLICADO em 07/12/2026 (v2.1.1) por ordem da Direção NEXO, com autorização da FOCO declarada pela Direção
   // (publicação, uso de imagem, vigência de horários/planos, campanha e vaga). Ver docs/REGISTRO-HOMOLOGACAO.md (P-01).
   // "homologacao: true" = modo prévia interna (faixa "não publicar" + selos). Em produção: false.
-  versao: "v2.1.1",
+  versao: "v2.1.2",
   homologacao: false,
 
   empresa: {
@@ -251,7 +251,7 @@ window.FOCO_CONFIG = {
     gtm: "",  // ex.: "GTM-XXXXXXX"
   },
 
-  nexo: { url: "https://www.nexobytech.com.br/" },
+  nexo: { url: "https://nexobytech.com.br" }, // crédito no padrão do site da Mac Estopas
 
   // Portal TARGET LOCK — FOCO NO ALVO (v2: ≈2,3 s de abertura + 0,6 s de transição para o Hero).
   // Tempos em milissegundos; distâncias em unidades do logotipo (o logotipo inteiro mede 604 de largura).

@@ -290,7 +290,7 @@ html:not(.js) .wod { display: none; }
 .galeria .espaco-midia { border-radius: var(--raio); }
 .galeria > li, .mosaico > li, .posts > li, .cards > *, .painel-planos > * { min-width: 0; }
 .galeria .espaco-midia, .mosaico .espaco-midia, .card__midia { min-height: 0; }
-.endereco a, .rodape p a[href^="tel:"], .rodape__nexo a { display: inline-flex; align-items: center; min-height: 44px; }
+.endereco a, .rodape p a[href^="tel:"] { display: inline-flex; align-items: center; min-height: 44px; }
 .mosaico { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
 .mosaico li { aspect-ratio: 3 / 4; }
 .mosaico li:first-child { grid-row: span 2; aspect-ratio: auto; }
@@ -363,8 +363,12 @@ html.fx .mosaico .revela.revela-pronta.visto { clip-path: inset(0 0 0 0); transf
 .rodape__links { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .rodape__links a { display: inline-flex; min-height: 44px; align-items: center; }
 .rodape__base { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.06); display: grid; gap: 8px; font-size: .82rem; }
-.rodape__nexo a { color: var(--aco); text-decoration: none; }
-.rodape__nexo a:hover { color: var(--texto); text-decoration: underline; }
+/* Crédito NEXO — padrão do site da Mac Estopas: linha centralizada, texto 11px discreto + logotipo NEXO by Tech (12px) */
+.rodape__dev { margin-top: 14px; }
+.dev-line { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0; font-size: 11px; color: var(--texto-suave); opacity: .7; transition: opacity .2s; }
+.dev-line:hover, .dev-line:focus-within { opacity: 1; }
+.dev-link { display: inline-flex; align-items: center; min-height: 44px; line-height: 0; } /* área de toque de 44px, visual igual ao padrão */
+.dev-link img { height: 12px; width: auto; display: block; }
 
 /* ---------------------------------------------------------------- WhatsApp flutuante */
 .whats-flutuante {
